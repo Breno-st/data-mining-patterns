@@ -9,6 +9,12 @@ three projects implementing pattern-mining algorithms in Python.
 | `sequence-mining-pattern/` | Frequent sequences | PrefixSpan and supervised, closed variants (information gain, WRAcc) |
 | `graph-mining-pattern/` | Frequent subgraphs | Tasks built on the course-provided gSpan library (`gspan_mining/`), run on molecule datasets |
 
+## Why I did it
+
+The goal was to understand the algorithms by implementing them from scratch, as the courses
+required, and to learn the computing cost of the different search strategies, in particular
+depth-first (vertical) search compared with level-wise search.
+
 ## Notes
 
 - `gspan_mining/` and the skeleton of the main scripts were supplied by the course. The tasks
