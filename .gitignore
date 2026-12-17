@@ -134,3 +134,4 @@ __MACOSX/
 nenv/
 .vscode/
 *.pkl
+*.pdf
