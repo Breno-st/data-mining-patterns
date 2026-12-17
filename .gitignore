@@ -127,3 +127,10 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# local-only
+.DS_Store
+__MACOSX/
+nenv/
+.vscode/
+*.pkl
